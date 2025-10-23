@@ -1,0 +1,19 @@
+{
+  "startUrls": [
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Sehat&query_place_id=ChIJOcnFNFr-ST4R4kUPUnqQN28"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Jabriah&query_place_id=ChIJlR8LTKwbuRUR-1C5U7bJz9E"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Jazirah&query_place_id=ChIJ71vFqxsHLz4R7w3x3CSL8rs"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Diriyah&query_place_id=ChIJYREbpwzhLj4Rs5gkDoqPuq0"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20King%20Saud%20St&query_place_id=ChIJo8le9J77ST4R8QJl8orKMOE"
+    }
+  ]
+}

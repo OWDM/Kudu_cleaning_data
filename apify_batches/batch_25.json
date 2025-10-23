@@ -1,0 +1,31 @@
+{
+  "startUrls": [
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Badai&query_place_id=ChIJ_3_fdGEmghURtNGYrjNuhxk"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Duwadimi&query_place_id=ChIJQbqIDkMdhxURtW088cwKAfM"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Panda%20Hypermarket&query_place_id=ChIJYy0yEQn9ST4R_VrA4qggYek"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Alhamraa%20Plaza%20-%20Al%20Mansourah&query_place_id=ChIJSVGVsFwPLz4R5WR38Zc8Aug"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Prince%20Sultan%20Bin%20Abdulaziz%20Rd&query_place_id=ChIJTU9-4kgDLz4Rja_rDGTkRC4"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Rehaily&query_place_id=ChIJB8bTxrpkwRURFASVcpMe6BE"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Riyadh%20-%20Aldar%20Albidaa&query_place_id=ChIJSdB-yJwJLz4RK4b5GvjwNYs"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Dubat&query_place_id=ChIJGfYAZ2XC_hURQM4-CRcGojE"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Naseem&query_place_id=ChIJOXwvWaYBLz4RZaqgwvLXXzc"
+    }
+  ]
+}

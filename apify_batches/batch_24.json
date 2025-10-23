@@ -1,0 +1,31 @@
+{
+  "startUrls": [
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Outside%20Othaim%20Mall%20Buraidah&query_place_id=ChIJbU_U3-xXfxURWQhtJ39ZU5E"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Takhassousi&query_place_id=ChIJFzbPbhcdLz4RE7_ggwQ70jI"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Town%20Center%20Al%20Hufuf&query_place_id=ChIJS6pzNVeWNz4RZAFIYDLwWTE"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Howtat%20Bani%20Tamim&query_place_id=ChIJQQb3CxL5JD4RC25JHpJYSNY"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Shuraybat&query_place_id=ChIJR-nP3NG_vRURB5j3O3eEYHM"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Hyper%20Panda&query_place_id=ChIJxw2OQvZX-xURhlyEgHBmoZM"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Prince%20Muteab&query_place_id=ChIJhapssL_RwxURF6nw0TDAQUI"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Mahayeel%20Asseer&query_place_id=ChIJwT9J-p2F5BUR0k2izWwyDks"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Omar%20Bin%20Al%20Khattab%20Street%20-%20Buraydah&query_place_id=ChIJqb654EVXfxUR3k6IsxpcerI"
+    }
+  ]
+}

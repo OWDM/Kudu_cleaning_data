@@ -1,0 +1,277 @@
+{
+  "startUrls": [
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Hokair%20Mall&query_place_id=ChIJEQ0zcfutqRURIm6-RWqpReA"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Muzahmiya&query_place_id=ChIJjfsX_M0vLz4ROYhkamtyBrg"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Asela%20View&query_place_id=ChIJs3oKqQVZ-xURzK-M3uJZZVc"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Zuhur%20-Dammam&query_place_id=ChIJ0QA0iLL9ST4RS-EFa21Tp5Q"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Riyadh%20Gallery%20Mall&query_place_id=ChIJQ25qOaTiLj4RptrX1QIdQNE"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Prince%20Sultan%20Ibn%20Abdulaziz&query_place_id=ChIJ1YZnU8RB1z8RiZaIB7zV10I"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Sanabel&query_place_id=ChIJx8l5QADLwxURJtq7QCeNJD4"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Alquwayiyah&query_place_id=ChIJtagUPQBHKD4Rp-PmOmqAKew"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Red%20Sea%20Mall&query_place_id=ChIJ14jAc83bwxURxJIBCSObPCk"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Tan'eem&query_place_id=ChIJMW9obAAdwhURuHEi4QKI-rQ"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Unaizah&query_place_id=ChIJ32tAEwLtgRUROjKm7rWKRAM"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Hamra%20Mall&query_place_id=ChIJQ0HlE_8BLz4RiqHpGIkOSGI"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Eastern%20Ring%20Road&query_place_id=ChIJA16LOAADLz4Rf17uD5ojcxM"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Mudhainib&query_place_id=ChIJISSqGbOVvRURvFIyuaBvw4Y"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Fuel%20Way%20Gas%20Station&query_place_id=ChIJX9UMUMMjNj4RhT3xhsO5Q6M"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Takhasosi&query_place_id=ChIJk1aCUfNZfxUROGgSPy97tHU"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Nakheel%20Plaza&query_place_id=ChIJiy0UDkNZfxUR6Yaw72BLMzw"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Mall%20of%20Dhahran&query_place_id=ChIJjUJkejHmST4RQZWx1kheagg"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20King%20Abdul%20Aziz%20Road&query_place_id=ChIJBc9vIACR5hURD2CtdfQ9CPI"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Othaim%20Mall%20-%20Khurais%20Road&query_place_id=ChIJCXVfFigBLz4RRO-xsRILUNU"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20The%20View%20Mall&query_place_id=ChIJtUxo4JgDLz4R0BamzGf7fac"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Umm%20Al%20Hamam&query_place_id=ChIJz4BmcgAdLz4RWqwMeE-dqo0"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Hafar%20Al%20Batin%20King%20Khaled%20Road&query_place_id=ChIJJRlypEpH1z8Rvz1iPe10OD8"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Khuzama%20-%20Al%20Kharj&query_place_id=ChIJLeqtJt9FJT4RTcPWilpQd6w"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Royal%20Mall&query_place_id=ChIJpeQDkUkdLz4RpwpbtSBm1Wo"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%203rd%20Al%20Akaria%20Mall&query_place_id=ChIJW3xWkiYDLz4RCJLVvCiru-c"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20King%20Fahd%20Rd&query_place_id=ChIJbw3gWdZPJT4RASdRGphdo9I"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Jeddah%20Park%20Mall&query_place_id=ChIJtytCq6HRwxURVz3dQVRVSZc"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Mubarraz&query_place_id=ChIJqYhLYQCXNz4Rs7BuIp3Z79A"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Yasmine%20Mall&query_place_id=ChIJKXJkA1vRwxURoTM24qKkbn8"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Salaam%20Mall&query_place_id=ChIJ15-VGd7PwxURFnd8qdPV6hI"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Hayat%20Mall&query_place_id=ChIJZdNs86gCLz4RkYNXbSOhC8Y"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Rabie&query_place_id=ChIJSaQPPADjLj4RasosK9loVPU"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Sulimaniyah&query_place_id=ChIJMfTDkB8DLz4R6nyuDIzBvPA"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Aflaj&query_place_id=ChIJ5-raCABTIj4RgBKVt2uEZnA"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu&query_place_id=ChIJnVwdj08cwRUR8a3DH_w8fgI"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20An%20Narjis&query_place_id=ChIJxyJGHsDlLj4R54msi7VE4tE"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=%D9%83%D9%88%D8%AF%D9%88%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%D8%A9&query_place_id=ChIJF3s007OlGhURaKM9kLWbEWE"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Jouri%20Mall&query_place_id=ChIJhUJPhhWJ6RURVM2clPQVwL4"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Rashid%20Mega%20Mall&query_place_id=ChIJJz83Sc6_vRURUGG15TStWpc"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Galleria%20Mall&query_place_id=ChIJadYfM8wPNT4R2ebCw4douLc"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Rashed%20Mall&query_place_id=ChIJdRgFKxLnST4RnKw62mEpTZg"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Othaim%20Mall&query_place_id=ChIJ29IyoM4HLz4RbBMhbGdS9eM"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Shoqiyah&query_place_id=ChIJW6OPcgAbwhURwGgrhnv34bk"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Hamra&query_place_id=ChIJeSmMtC3DST4Rz6MNIcZFWXY"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=%DA%A9%D9%88%D8%AF%D9%88%20KUDU&query_place_id=ChIJA-yy9o6hNT4REpaZJ1bN6gs"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Marina%20Mall&query_place_id=ChIJ5_IJciP7ST4RVomFZiuS_Tw"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Cenomi%20Al%20Nakheel%20-%20Dammam%20Mall&query_place_id=ChIJsyLrjVD9ST4R-sdkBfhJfSc"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Wadi%20Al%20Fara&query_place_id=ChIJwYuWPhfhvxURr4f8KgEN0uQ"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-Al%20Faisaliah&query_place_id=ChIJLVF_CgCJ6RURl_EeE8ng6jI"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Sulaymaniyah&query_place_id=ChIJf1vfZwDNwxURcoJ_BdF70_Q"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Sudair%20Industrial%20City&query_place_id=ChIJ8bAzEsQHKz4RdrWs6go7x1k"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Dahi&query_place_id=ChIJdbbFCGNffxURAOnZSyCjTM0"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20AlMatarifi%20AlGharbi&query_place_id=ChIJh0JHZQC9Nz4RI084gdvEeAQ"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Umluj&query_place_id=ChIJxTcDh2WhsBURtruKJWvmfU8"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Prince%20Sultan&query_place_id=ChIJ2f_EzO2p_BUR47QEhndIiIM"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Yarmouk%20Road%20Dammam&query_place_id=ChIJRc1A_Hb_Lj4R98gm5YRhbvo"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Tabuk%20Park%20Mall&query_place_id=ChIJdfFUrFCzqRURe8Rhm83gN_s"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Alandalus%20Mall&query_place_id=ChIJidCvORLPwxURCOAE1xmyv6g"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Faisal%20University&query_place_id=ChIJB2cwi8UFLz4R_3_WT_jLdD8"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Inside%20Othaim%20Mall%20Buraidah&query_place_id=ChIJg9L68dpXfxURaCbhgOwHqr8"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Noor%20Mall&query_place_id=ChIJA6vfM8u_vRURciTlr9Fhg0E"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Hittin&query_place_id=ChIJDZmX7K7hLj4RYT9BfD0lV3w"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Taif%20Park&query_place_id=ChIJyxhJ9Owv6hUR1ZZ0pfm55nU"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Ahsa%20Mall&query_place_id=ChIJm95TAxaRNz4RzR29W7G33Wk"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=%D9%83%D9%88%D8%AF%D9%88%20Kudu&query_place_id=ChIJAfLQIQBlwRUR8_0tON5uT5A"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Corniche%20Khobar&query_place_id=ChIJHfI-MyfpST4RbhhIKMv6kuA"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Jubail%20Mall&query_place_id=ChIJd56FojyhNT4RY2nCty-BkHc"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20The%20Village%20Mall&query_place_id=ChIJA4Abt-p9wRURDuWBBcu2PBY"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-Al%20Arid&query_place_id=ChIJoxPfIgDlLj4RxGK0meeBIj4"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20KAIA%2C%20Pilgrims%20Hall&query_place_id=ChIJn3TwQ57ZwxURVqrqdXV-K0A"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Abha%20Airport&query_place_id=ChIJY7noJQCp_BUR-FgW9loSkcE"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Sheikh&query_place_id=ChIJh-bn1GvtgRURXvbSvBKe0ls"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=%D9%83%D9%88%D8%AF%D9%88&query_place_id=ChIJdSg0SQC9Nz4RRfnAo1iP3Io"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu&query_place_id=ChIJS-wLZgDlLj4RXvgQdLGpW68"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=%D9%83%D9%88%D8%AF%D9%88%20Kudu&query_place_id=ChIJzXnHfgDtNz4R8vmzcZTZPCk"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Othaim%20Mall%20-%20Hofuf&query_place_id=ChIJR1WrsKaXNz4RZkFGEylmM04"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-Al%20Falah&query_place_id=ChIJIwdz5YX9Lj4RdeLIaqug8pg"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Riyadh%20Zoo&query_place_id=ChIJnzwv6XAFLz4R-uRkURfcdvo"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-Tuwaiq&query_place_id=ChIJBR4hO08jLz4RX1FNjpUk_po"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=%D9%83%D9%88%D8%AF%D9%88&query_place_id=ChIJbfIrVQAb5RURQv7jfSemxGA"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Othaim%20Mall%20-%20Dammam&query_place_id=ChIJHbg7O6L7ST4RlPC6McZcntA"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=%D9%83%D9%88%D8%AF%D9%88%20Kudu&query_place_id=ChIJY9BFTQBHJT4RoJTEYVkNMUs"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=kudu%20-%20Al%20Qassim%20Airport&query_place_id=ChIJN5uTa_wDghURR-QuA8TmkCE"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-Al%20Safa&query_place_id=ChIJFbKYBtTRwxURguGmUdK47sg"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Hui%20Wok&query_place_id=ChIJVU5I-bzrvRURNhCIgkLm6g0"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=KUDU&query_place_id=ChIJI8SsZwAFLz4RlBUyRYEjFF4"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=%D9%83%D9%88%D8%AF%D9%88&query_place_id=ChIJfeMvQZ4B5RURupCoBJPTaAQ"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Khurais%20Plaza&query_place_id=ChIJ646XYgABLz4RUvMU5raDSH0"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Najran%20Park%20Mall&query_place_id=ChIJ3XoId3bd_hURIPw6DGI4n3M"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Prince%20Sultan%20University&query_place_id=ChIJ6V1dBnIDLz4Ri0zHhMpbI34"
+    }
+  ]
+}

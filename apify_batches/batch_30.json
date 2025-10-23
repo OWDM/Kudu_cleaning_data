@@ -1,0 +1,52 @@
+{
+  "startUrls": [
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Qarahin%20District%2CTaif&query_place_id=ChIJKZygCx6N6RUR3qoR27qCOF8"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Qirawan&query_place_id=ChIJswytLAHlLj4ReA7dEEG70rc"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Masadiyah%20District%20-%20Arar&query_place_id=ChIJaUynJmANbBURELpKUhfJBPc"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Zulfi&query_place_id=ChIJBdoToMbDfxUREOxIFWfBugc"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Maizilah&query_place_id=ChIJO6rjQLWrLz4RrHp1fBCmRPk"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Nahdah&query_place_id=ChIJM6TBgkMALz4R_dkYmws1huE"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Samer%20Jeddah&query_place_id=ChIJq-3RCiXTwxURLc-rPGmL5d0"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Masjid%20Al%20Nabawi-Al%20Haram&query_place_id=ChIJV0hLyaq_vRURfmJf5mRATW8"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Mithnab&query_place_id=ChIJx3KLuQy5gRURj9D1bdNgYcU"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Skaka&query_place_id=ChIJecuj-VDHchURAO2ARX6zwlc"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Tuwaiq%20Plaza&query_place_id=ChIJZTHhWfQZLz4RFJFAqlfdQY4"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=%D9%83%D9%88%D8%AF%D9%88&query_place_id=ChIJKVa0oc_lLj4RTBbfi15QRYM"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20An%20Naqrah%20Hail&query_place_id=ChIJQ8ON8fA_dhURKmQl-ccsEi4"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Sahafah&query_place_id=ChIJzRxog0HlLj4RYeGOjylBa2o"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Aridh%2C%20Al-Madinah&query_place_id=ChIJyaM2dEmVvRURWVmW-MNipDY"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Abha%20Alkhalidiyah&query_place_id=ChIJZSENOJFV-xURdgA2-C9qLfk"
+    }
+  ]
+}

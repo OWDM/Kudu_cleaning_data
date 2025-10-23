@@ -1,0 +1,99 @@
+link 1:
+https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Park%20Avenue&query_place_id=ChIJrVgg2j39Lj4Ruw5sFLwPml0
+
+link 2:
+https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Prince%20Sultan%20Air%20Base&query_place_id=ChIJzdFr56fLOj4Rn6gGODWsDzU
+
+link 3:
+https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Makkah%20Haram&query_place_id=ChIJxX_LAQIbwhURh3PZrzCTc4s
+
+link 4:
+https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Dareen%20mall&query_place_id=ChIJb-GNkoH-ST4ROXEcx469gRQ
+
+link 5:
+https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Aziz%20Mall&query_place_id=ChIJCW4LIADRwxURQzN0gbm6TM0
+
+link 6:
+https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Riyadh%20Makkah%20Road&query_place_id=ChIJP3SiX8YdLz4RHZOEAxlJs-g
+
+link 7:
+https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Hawtah%20-%20Al%20Rass&query_place_id=ChIJb2yjDvzLgxUR1Yyum4N7vIA
+
+link 8:
+https://www.google.com/maps/search/?api=1&query=Kudu%20-%20An%20Naseem%2C%20Jeddah&query_place_id=ChIJG62LeOzPwxURlzme_WlhAlU
+
+link 9:
+https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Muruj%20-%20Riyadh&query_place_id=ChIJjV1wFwD9Lj4R6cQb49b-gSg
+
+link 10:
+https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Bawadi%20Jeddah&query_place_id=ChIJPdDlJADRwxURupRqu0YdQ3A
+
+link 11:
+https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Granada%20Center&query_place_id=ChIJY0crher9Lj4RmEh7Qyp_ENo
+
+link 12:
+https://www.google.com/maps/search/?api=1&query=Kudu&query_place_id=ChIJH7RjzXv9ST4RiMGBPpdb72o
+
+link 13:
+https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Sharafiya%20Khamis&query_place_id=ChIJIUwUOQBb-xUR638MzIWVcNc
+
+link 14:
+https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Hijaz%20Mall&query_place_id=ChIJUZHXIz0bwhURgCsYWOVnyvA
+
+link 15:
+https://www.google.com/maps/search/?api=1&query=Kudu%20%2CKing%20Khaled%20Rd&query_place_id=ChIJc2wxPgCXvRUReSZLYD4D6lM
+
+link 16:
+https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Ahmed%20Bin%20Al%20Khattab%2C%20Tuwaiq&query_place_id=ChIJvbkLmqUZLz4RqDx9aeGjVKE
+
+link 17:
+https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Alnaseem%20-%20King%20Khalid%20Rd%2C%20Taif&query_place_id=ChIJYUiEtAWJ6RURvFLA3gECXGM
+
+link 18:
+https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Panorama%20Mall&query_place_id=ChIJ1Q7Y2MwcLz4RHNWQE2BMB14
+
+link 19:
+https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Qryniah&query_place_id=ChIJG45rfAC1wxUR5f3YAVjA6oM
+
+link 20:
+https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Burj%20-%20Al%20Kharj&query_place_id=ChIJ__l_EABPJT4RZhAy-L_Tuws
+
+link 21:
+https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Khadra%2C%20Mecca&query_place_id=ChIJ42VycAABwhURQRI_xITM_ls
+
+link 22:
+https://www.google.com/maps/search/?api=1&query=Anas%20Bin%20Malik%20Road%2C%20Al%20Malqa%20District&query_place_id=ChIJj5UzQ6DlLj4ROvhXg9aypRQ
+
+link 23:
+https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Taif's%20Heart%20Mall&query_place_id=ChIJoxShcD2J6RURUBiAtBmLALQ
+
+link 24:
+https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Ar%20Ruddaf%20-%20Al%20Hadayiq%20-%20Taif&query_place_id=ChIJdQiYd4GP6RUR1Vi8M5SNAco
+
+link 25:
+https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Khamis%20Mushait%2C%20Al%20Wisam&query_place_id=ChIJv4S63klb-xUR4Z8GT7h-UT0
+
+link 26:
+https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Salaam%20Mall&query_place_id=ChIJ7x7UcMEaLz4R_2u8tEoirvM
+
+link 27:
+https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Ar%20Rawdah%20District&query_place_id=ChIJTb-8ttvRwxURet_P4wlRl14
+
+link 28:
+https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Nahda&query_place_id=ChIJS-XXUS5RfxURKyrNa7Nk_Q0
+
+link 29:
+https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Rabi'%2C%20Jeddah&query_place_id=ChIJHSxZXR_RwxURqHYW3FoNvqQ
+
+link 30:
+https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Nuzha&query_place_id=ChIJuWLg6ZO9Nz4RP7bQfqzWjpE
+
+link 31:
+https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Ras%20Tanura&query_place_id=ChIJW7Hwgd4JSj4Rdr8xpAL2e3E
+
+link 32:
+https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Nakheel%20Mall&query_place_id=ChIJX7vo37n9Lj4RDhuyqSzv2Hk
+
+link 33:
+https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Mall%20of%20Arabia&query_place_id=ChIJx6VIPlbXwxURUb0vKaUQ140
+

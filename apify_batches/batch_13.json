@@ -1,0 +1,19 @@
+{
+  "startUrls": [
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Sulaimaniyah&query_place_id=ChIJ3XcJih4DLz4RYyJwLDmImGA"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Sasco%20Station&query_place_id=ChIJMUdWlhz_Rj4R1Oqbucr2Wh8"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Najm%20Al%20Din%20Al%20Ayyubi&query_place_id=ChIJ36uZEWIXLz4RRk-S_FsrUfk"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Yarmuk&query_place_id=ChIJ3QJ9Asf_Lj4RnA2mUBvpYx8"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Imam%20Turki%20Ibn%20Abdullah%20Rd%2C%20Alulaya&query_place_id=ChIJA9z0Kx6tqRUR7S1VQ_l-kCY"
+    }
+  ]
+}

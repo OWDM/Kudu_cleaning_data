@@ -1,0 +1,22 @@
+{
+  "startUrls": [
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Imam%20Ali%20Ibn%20Abi%20Talib%20St&query_place_id=ChIJAddk31f7ST4RCQuTyX4C3mI"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Bilad%20Center&query_place_id=ChIJl4U9-0kBLz4RGZqsrZlqCT4"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20King%20Fahd%2Falfaisaliah%20Plaza&query_place_id=ChIJNauf4pP9ST4RimKZdVWGKk0"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Western%20Ring%20Rd&query_place_id=ChIJtdehReBAdhURb6AEG3Ar6Jg"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Ahmed%20Al-Damiati&query_place_id=ChIJWe6_Nkr9Lj4RNKRiZvWMh_w"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Mohammed%20Bin%20Fahd%20Street%20-%20Dammam&query_place_id=ChIJ2ZHwv0z7ST4RWSAHSjey8hY"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "startUrls": [
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Khalidiyyah%20-%20Mecca&query_place_id=ChIJzUUOTu8awhUR6KeMLxw2q78"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Huwaya&query_place_id=ChIJF3Jj9q8v6hUR-Xl86rZcg8Q"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Ibn%20Taymeyah%20Rd&query_place_id=ChIJ_dw_9kQOLz4RnFJvy_dAWn4"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Nakheel&query_place_id=ChIJz4fsl0LiLj4RkAf_DQEPtUk"
+    }
+  ]
+}

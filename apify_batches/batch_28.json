@@ -1,0 +1,40 @@
+{
+  "startUrls": [
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Safraa&query_place_id=ChIJoeXAW55ZfxURkWor0WQyqIA"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=%D9%83%D9%88%D8%AF%D9%88%20%D8%A7%D9%84%D8%A7%D9%82%D9%84%D9%8A%D9%85%D9%8A&query_place_id=ChIJIZEVTfe7chUROPMCL22NKbE"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Khaybar&query_place_id=ChIJqz9dwxMnoxURbPPXeLyeqRQ"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Ishbiliyah&query_place_id=ChIJO54tjiwALz4RgZkIvMvFWQY"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Quds&query_place_id=ChIJaX0Hio8BLz4RqziLrIIuquE"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al-Shiraa%20-%20Al%20Khobar&query_place_id=ChIJ_-YmK-vbST4RqPKSGg0Knhs"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu&query_place_id=ChIJ_VCIx84dzD8RZzBQePvPx3Q"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Muhammadiyah%20District&query_place_id=ChIJxfio6xHZwxURZyAoY3Doro0"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Badiah&query_place_id=ChIJUXn2w3MFLz4R8cp9k20q1Ko"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Safwa&query_place_id=ChIJh51WauL5NT4R6iEbQL3UAwc"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Petro%20Hala%20Gas%20Station%20-%20Al%20Fursan&query_place_id=ChIJXQpKko8dNj4RGwuuNEZYbVA"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Hamadaniyyah%20St&query_place_id=ChIJf7kjmwt9wRURUxJcOCNYqRc"
+    }
+  ]
+}

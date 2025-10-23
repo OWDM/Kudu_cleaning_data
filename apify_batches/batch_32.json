@@ -1,0 +1,79 @@
+{
+  "startUrls": [
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Sahafa%20King%20Fahad%20Road&query_place_id=ChIJE8DIqXrjLj4R4_oHgVs4v48"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Rasf%20District&query_place_id=ChIJg8Pz9Lk_dhURAL_F1RMWh78"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Sasco%20Palm%20Dammam%20Petrol%20Station&query_place_id=ChIJt9EubPakMT4RUU8JX-n97JQ"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Grand%20Mall-Othaim&query_place_id=ChIJhZ6ulEs_dhURiGJT0oDQxYo"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=KUDU&query_place_id=ChIJDUWoxMr9Lj4RUkF8lvcBr_8"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20King%20Khalid%20Military%20City&query_place_id=ChIJT97aWQCr1z8RJL-xVXekzaE"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20University%20Street%20-%20Hofuf&query_place_id=ChIJO2FyYXGRNz4Rl3iUYnLnkm4"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Suwayfilah&query_place_id=ChIJmfuegRdFdhURcNQIvveuerE"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Dhahrat%20Al-Badiah&query_place_id=ChIJrXfTZfYbLz4R0YUrJZPq_AA"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=kudu%20-%20An%20Narjis%203&query_place_id=ChIJs43zGzz7Lj4RDmJvaIpDIyI"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20An%20Nawwariyyah&query_place_id=ChIJcTfwLQD3wRURQ1IjNrptbJI"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Tahlia%20District%20-%20Al%20Khobar&query_place_id=ChIJBcokYQDFST4RR0pWDCQ6K8c"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Haifa%20Mall&query_place_id=ChIJGec-CcPPwxURyje1dqUOEEo"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Kawkab&query_place_id=ChIJ21yVAvMDLz4RHRzzEdTbTz0"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20King%20Faisal%20Hospital&query_place_id=ChIJyb_RmlMDLz4RqAdvFtDRVdE"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20ADNOC%20Gas%20Station%20Hufoof&query_place_id=ChIJbc7NTl-RNz4RBQkzLqH03qo"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Mecca%20Mall&query_place_id=ChIJoVivqDAEwhURfpsAPlmNSDA"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Ahad%20Rafidah&query_place_id=ChIJuWBiNSih_BURlTyZSN0hwtY"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Hofuf%20South&query_place_id=ChIJ1SpsIrORNz4RAY8KhPPK6bI"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Abha&query_place_id=ChIJxQbnVCBT4xUR-jTqVSzansQ"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Northern%20Salmaniya%20-%20Hofuf&query_place_id=ChIJuRJg49CXNz4R9ar_Q-FAbmg"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Faisaliah%20-%20Al%20Kharj&query_place_id=ChIJoW67rphPJT4RGKpL9wjrr1A"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Mada'en%20Al%20Fahad&query_place_id=ChIJyVgqSbjNwxUR7yyEEfJZJrk"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Marwah%20District%20%2C%20Jeddah&query_place_id=ChIJMe7pNiPXwxURgJXAZqsxDCE"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Bahah&query_place_id=ChIJiZpTZABH7xURFH6tCPfEqeA"
+    }
+  ]
+}

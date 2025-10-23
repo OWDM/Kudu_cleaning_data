@@ -1,0 +1,34 @@
+{
+  "startUrls": [
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=kudu&query_place_id=ChIJ-ciUBfAuDRURYj2pkeZ7yiQ"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Muruj%20-%20Tabuk&query_place_id=ChIJBZr7Tm6tqRURruxgYjcl7GM"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Karama%20Rd&query_place_id=ChIJecCQNFYFNT4RNGCDWcN6IL8"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Bishah&query_place_id=ChIJ5xKse_0r8BUR4jXZoZkNkG0"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Aarid&query_place_id=ChIJucEFFePlLj4R9yV7i_ZKw1Q"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Ageeg%20Square&query_place_id=ChIJn2QOWv7jLj4RjUpEOuOfXCE"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Alarid%20KFR&query_place_id=ChIJxYub_J_lLj4RW9EZYDYxRpE"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Faisaliyah&query_place_id=ChIJfz-lbrcHEBURMXn50QfcmPs"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20King%20Soud%20Road%20-%20Skaka&query_place_id=ChIJEzAHYde7chURcOBWtdG0yhM"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Mahalah%20Rd&query_place_id=ChIJOaC3hbtQ-xURlM23JksgPxg"
+    }
+  ]
+}

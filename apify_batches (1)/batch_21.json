@@ -1,0 +1,25 @@
+{
+  "startUrls": [
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Moj%20Plaza&query_place_id=ChIJZyLh0gZjwRUR2BKLKSt_umE"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Rawabi%20Qibaa%20Market&query_place_id=ChIJqzHTyJm_vRURLb8PUi2A3f4"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Sheikh%20Jaber&query_place_id=ChIJi4BcRrv_Lj4R-MIl1ob0U2U"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20King%20Fahd%20Rd%2C%20An%20Nahdah&query_place_id=ChIJ0yTeIBFPJT4RGYb981bgLfg"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Dhahran%20Center&query_place_id=ChIJXUlgmSPoST4R1W0LMtuyyO8"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=kudu%20-%20Hamra&query_place_id=ChIJyWpPFhb-Lj4R1cHYN5lvDn4"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Difa&query_place_id=ChIJh4eQ5VanLz4Rm-KDw05Rxas"
+    }
+  ]
+}

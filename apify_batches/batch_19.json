@@ -1,0 +1,25 @@
+{
+  "startUrls": [
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Unaiyza&query_place_id=ChIJlwAB1PDvgRURxU0yv9Dnvks"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Tuwaiq%20-%20Riyadh&query_place_id=ChIJLTvyOZMZLz4R4BTgEEXkHDo"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Malqa&query_place_id=ChIJsdSQujjnLj4RYzHDhaTKkCU"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Ulaishah&query_place_id=ChIJAQ9Np9YELz4ROjiEp11CNqk"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Airport%20Rd%20-%20Jazan&query_place_id=ChIJDdNhwbDjBxYRUVBMiEoVEfM"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20King%20Salman%20Rd&query_place_id=ChIJPalFtZP6Lj4R7Zqqj8-ErhQ"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Raya%20Business%20Center&query_place_id=ChIJezn6F7IfNj4RXmXpYKqwGKk"
+    }
+  ]
+}

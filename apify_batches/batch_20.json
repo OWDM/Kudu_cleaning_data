@@ -1,0 +1,25 @@
+{
+  "startUrls": [
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20King%20Abdullah%20Rd&query_place_id=ChIJH-SECfsBLz4RVaadNPfOKeI"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Khanshalila&query_place_id=ChIJZ8Nl7koPLz4R4znqGG2OANo"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu&query_place_id=ChIJidHVr1w_1z8R_MtsEopxjwk"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Riyadh%20Aziziya%2C%20Al%20Shabab%20street&query_place_id=ChIJ5ehWsggJLz4RH2as_zM_hJs"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Qurtubah&query_place_id=ChIJbX8Pyz78Lj4RmTuoT3ewLMw"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Dhahrat%20Al%20Badi'ah&query_place_id=ChIJmd9scZgaLz4R-fCtg2FsGTk"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Fatima%20Zahra%20Street&query_place_id=ChIJO9iqIkf7ST4Rga-YInw0pcg"
+    }
+  ]
+}

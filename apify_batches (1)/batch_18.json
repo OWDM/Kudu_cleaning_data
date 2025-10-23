@@ -1,0 +1,22 @@
+{
+  "startUrls": [
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20King%20Saud-Dammam&query_place_id=ChIJtXZeLon9ST4RifHt1QIlxEA"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Rimal&query_place_id=ChIJtbQKwR__Lj4RR7CqADYmEdg"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Doha%20Center&query_place_id=ChIJ077_ERPmST4RfRt6YPpQrUE"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Riyadh%20-%20Laban%20Exit%2033&query_place_id=ChIJx-2o5jgZLz4R1gW2__1LRKI"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Nazim&query_place_id=ChIJWSJiceCqLz4RWBekBY1QNdM"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Nahda%20Park&query_place_id=ChIJn7iBx1QBLz4RDqhKLHu4b7E"
+    }
+  ]
+}

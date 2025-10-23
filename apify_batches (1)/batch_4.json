@@ -1,0 +1,13 @@
+{
+  "startUrls": [
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Seteen%20Palace&query_place_id=ChIJGSYDr44DLz4RN8toPusksnY"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Saqr%20Quraish%20Rd&query_place_id=ChIJ-3yT3oHawxURVZAdR9VhLAo"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Rayyan&query_place_id=ChIJcXc8XNMALz4RPgfuyDKND4Y"
+    }
+  ]
+}

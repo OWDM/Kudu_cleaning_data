@@ -1,0 +1,13 @@
+{
+  "startUrls": [
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Obeikan%20Market&query_place_id=ChIJI0vVGy-J6RURzg7cyJ-3IxM"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Renaissance%20Center&query_place_id=ChIJEWjQx7iO6RURO_5b2sSWHnM"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Eirad%20Plaza%20Mall&query_place_id=ChIJ0Wv_8of9Lj4RlvmURog8Jmo"
+    }
+  ]
+}

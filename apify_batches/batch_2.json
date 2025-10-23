@@ -1,0 +1,13 @@
+{
+  "startUrls": [
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Marooj&query_place_id=ChIJnXQCfimr_BURn7dklsv5LGE"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Duraihimiyah&query_place_id=ChIJYZSSHJMPLz4RE9OjQ86aoYc"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20National%20Guard%20Hospital&query_place_id=ChIJt-FCdziqLz4ROUyNGUJSc9I"
+    }
+  ]
+}

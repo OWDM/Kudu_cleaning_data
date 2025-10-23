@@ -1,0 +1,13 @@
+{
+  "startUrls": [
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Event%20Mall&query_place_id=ChIJCUC6lIfMwxURzvj0Obg7rz0"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Thumamah%20Rd&query_place_id=ChIJcRgIF6n-Lj4Re0IjnfX_ogU"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Malaz&query_place_id=ChIJ1cVl5EEELz4R5OEzVhvNnmQ"
+    }
+  ]
+}

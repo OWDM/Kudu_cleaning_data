@@ -1,0 +1,28 @@
+{
+  "startUrls": [
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Suwaidi&query_place_id=ChIJbUa9yegPLz4R8hDatlo4ypk"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Jeddah%20St&query_place_id=ChIJHYdv36CtqRURkIKy7uXV4jg"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Riyadh%20-%20Al%20Ha'ar&query_place_id=ChIJfe9lXlsJLz4Rk5g5q8_JSRM"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Othman%20Bin%20Affan%20Road&query_place_id=ChIJR1rvWBj9Lj4Rx0El7gccSM8"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Jamiyah%20Al%20Arabiyah&query_place_id=ChIJh9PubO0FuRUR65Cs9DF_pMU"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Turaif&query_place_id=ChIJ02C9nKZhERURIw4_314xYYE"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Hazm&query_place_id=ChIJOTPxx8ARLz4RK7xlT5uUPRc"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Rajhi%20District&query_place_id=ChIJORwFv-yvqRURkYHWQn_owcU"
+    }
+  ]
+}

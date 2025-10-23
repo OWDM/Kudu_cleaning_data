@@ -1,0 +1,19 @@
+{
+  "startUrls": [
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Taawun&query_place_id=ChIJ4xb2oXf9Lj4RH8FtAryuMwo"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Bir%20Uthman&query_place_id=ChIJJRpPt9C-vRURWeEpdcwyDF8"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Sasco%20Station-King%20Khalid%20Int'l%20Airport&query_place_id=ChIJzXDqXPH7Lj4R3Lk15FD9ifw"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Hizam%20Al%20Akhdar&query_place_id=ChIJt_OwumPoST4RbUFTKIjWYps"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Hira%20St-Al%20Nahdah&query_place_id=ChIJ74Cn30PawxURRSIROr63vOc"
+    }
+  ]
+}

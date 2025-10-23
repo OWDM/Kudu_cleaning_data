@@ -1,0 +1,16 @@
+{
+  "startUrls": [
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Hiraa%20-%20Next%20To%20Star%20Markets&query_place_id=ChIJxcx47CnXwxUR1MHCG_ajQlc"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Azizia%20Plaza&query_place_id=ChIJN4abiZ64vRURLtXA3ViIeDs"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Shifa&query_place_id=ChIJz_tUdQBZ-xURasvtH0Eut7g"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Rakah%20Al%20Shamaliyah&query_place_id=ChIJdTPtO0HvST4RMxDCV0Hixls"
+    }
+  ]
+}

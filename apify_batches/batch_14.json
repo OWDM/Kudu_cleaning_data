@@ -1,0 +1,19 @@
+{
+  "startUrls": [
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Dirab&query_place_id=ChIJ0d8pXM4PLz4RIIxg28Ac98k"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Prince%20Mohamed%20Ibn%20Abdul%20Aziz&query_place_id=ChIJhRIPDRe-vRURsRc0BZEnlMA"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Majmah&query_place_id=ChIJ3XeaDCjGKj4R656wSgY3HeE"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Palestine%20Street&query_place_id=ChIJAWQABOHPwxURYZSTmIDgMZ0"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Rehaily%20Station&query_place_id=ChIJ7z321anMwxURbdGFKgiik5o"
+    }
+  ]
+}

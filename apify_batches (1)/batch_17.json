@@ -1,0 +1,22 @@
+{
+  "startUrls": [
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Wurud&query_place_id=ChIJkS9w-7ACLz4R5CsvilgzCLM"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Irqah&query_place_id=ChIJU9UyinYeLz4RZIBe2UNdhU0"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Shafa%20St&query_place_id=ChIJAdaJndQeLz4RUvcAlqc9sn4"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Amarah&query_place_id=ChIJnb5IE8EHuRURtXVkBwLSlbs"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20New%20Industrial%20Area&query_place_id=ChIJ0TAWD3ahLz4RyLdrt965VIU"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Balajurashi%20Mall&query_place_id=ChIJ99HOM6ld7xURhz0ZbmGC9Uk"
+    }
+  ]
+}

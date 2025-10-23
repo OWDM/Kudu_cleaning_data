@@ -1,0 +1,16 @@
+{
+  "startUrls": [
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Tantura&query_place_id=ChIJUVrhwpWrpRURV6xA1VsTPu0"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Murabba&query_place_id=ChIJy9mL3I0ELz4ReVml8JcaeJk"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Aqiq&query_place_id=ChIJ98pULXXjLj4RmyK2DuVNvko"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Khashm%20Al%20Aan&query_place_id=ChIJh-yl_UuoLz4RKrdtavcCqTM"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+    "includeWebResults": false,
+    "language": "ar",
+    "maxImages": 0,
+    "maxReviews": 4000,
+    "maximumLeadsEnrichmentRecords": 0,
+    "reviewsSort": "newest",
+    "scrapeContacts": false,
+    "scrapeDirectories": false,
+    "scrapeImageAuthors": false,
+    "scrapePlaceDetailPage": false,
+    "scrapeReviewsPersonalData": true,
+    "scrapeTableReservationProvider": false,
+    "skipClosedPlaces": false,
+    "startUrls": [
+        {
+            "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Sahafa%20King%20Fahad%20Road&query_place_id=ChIJE8DIqXrjLj4R4_oHgVs4v48",
+            "method": "GET"
+        }
+    ]
+}

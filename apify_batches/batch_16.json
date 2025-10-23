@@ -1,0 +1,22 @@
+{
+  "startUrls": [
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Jizan%20-%20Al%20Kornish&query_place_id=ChIJA5Lg0AQICBYRVp9nKqJ4hcg"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Riyadh%20-%20Laban%20Exit%2034&query_place_id=ChIJ6e99vJwfLz4R1eWou1bRCbU"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Qaswa&query_place_id=ChIJBw61y6TAvRURxbfxxst7vKI"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Warehouse%20Area-Qatif&query_place_id=ChIJe3iTwwoASj4RQ7PM5SldkUc"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Jabal%20Al%20Nur&query_place_id=ChIJZ_JvBZ8DwhURO5Zxg-19mHg"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Zibarah&query_place_id=ChIJMZDPuj1HdhURUNoqqz3_jKY"
+    }
+  ]
+}

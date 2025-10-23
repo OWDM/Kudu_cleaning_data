@@ -1,0 +1,46 @@
+{
+  "startUrls": [
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Wadi%20Plaza&query_place_id=ChIJP5-4tnia9RURmb8r0nPpeNw"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20An%20Narjis%202%20%2C%20Riyadh&query_place_id=ChIJH02ZAADvLj4RkpyG1fb4wqI"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Rawdah&query_place_id=ChIJywW7drcBLz4R1hLUpPVqOpM"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Alhalqah&query_place_id=ChIJGQ6OWhEn6hURnzw2BDe0pZc"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Andalus%20Plaza&query_place_id=ChIJEd2Kb539ST4RAL1m4EEkMHk"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20As%20Suwaidi%20Al%20Gharabi&query_place_id=ChIJPYUdw9QbLz4Ruc3Du_hrxkQ"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Panda%20Al%20Jubil&query_place_id=ChIJ095auo-gNT4RjAdFrOhjmlg"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Tabarjal&query_place_id=ChIJnW6TZ0hEDhURky7fqqHJnWA"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Mahdiyah&query_place_id=ChIJM7U5zFMhLz4RL3zU3TQyCIo"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Afif&query_place_id=ChIJcbhjZMW-jxURbYBvL1JselI"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20King%20Abdulaziz%20Road%20-%20Bukayriyah&query_place_id=ChIJBfzHFMkjghURkO2JmmWXlE8"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Diplomatic%20Quarter&query_place_id=ChIJIRP8uFEcLz4RQBsNZIBXn6E"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Andalus%20Branch%20Rd&query_place_id=ChIJDUALttzPwxURAq0qYWF1lHk"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Kudu%20-%20Al%20Salehiyah&query_place_id=ChIJFY9v8219wRUR3Ifyu_5hEVE"
+    }
+  ]
+}
